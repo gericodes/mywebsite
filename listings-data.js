@@ -975,9 +975,28 @@ const LISTINGS = [
     img: 'https://imotstatic2.focus.bg/imot/photosimotbg/2/418//big1/2c177928415423418_M.jpg',
     feats: ['🛏 2 стаи', '📐 60 м²', '🏢 Етаж 4/5', '🛋 Частично обзаведен'],
     href: 'listing.html?id=55'
-  }                          
+  },                          
   
 
+  {
+    id: 56,
+    deal: 'sell',
+    city: 'asenovgrad',
+    cityLabel: 'Асеновград',
+    type: 'apartment',
+    typeLabel: '🏢 Апартамент',
+    price: '1 100',
+    priceUnit: '€ / м²',
+    priceRaw: 66946,
+    size: 60.86,
+    isNew: true,
+    featured: true,
+    title: 'Нови апартаменти в кв. Запад, Асеновград – ново строителство',
+    location: '📍 кв. Запад, Асеновград',
+    img: 'https://github.com/gericodes/mywebsite/blob/main/56/01_Asenovgrad_Zapad_den.jpg?raw=true',
+    feats: ['🛏 2 и 3 стаи', '📐 60–93 м²', '🏢 Етажи 2–5', '🏗 Ново строителство'],
+    href: 'listing.html?id=56'
+  }
 ];
 
 // Групи за филтрите и броячите: всичко извън Асеновград/Пловдив е „Други“
