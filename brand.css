@@ -144,3 +144,29 @@ footer { background: var(--navy-deep); }
 
 /* Полетата във формите ползват шрифта на сайта */
 input, textarea, select, button { font-family: inherit; }
+
+/* ── Услуги ── */
+#services { background: var(--white); }
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+}
+.service-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1.6rem 1.5rem;
+  display: flex; flex-direction: column; gap: .6rem;
+  transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+.service-card:hover { border-color: var(--accent); box-shadow: 0 10px 28px rgba(27,37,51,.08); transform: translateY(-2px); }
+.service-icon {
+  width: 46px; height: 46px; border-radius: 10px;
+  background: var(--accent-light); color: var(--accent);
+  display: flex; align-items: center; justify-content: center;
+}
+.service-icon .ico { width: 24px; height: 24px; }
+.service-title { font-size: 1.05rem; font-weight: 700; color: var(--ink); margin: .3rem 0 0; }
+.service-text { font-size: .92rem; line-height: 1.6; color: var(--mid); margin: 0; }
