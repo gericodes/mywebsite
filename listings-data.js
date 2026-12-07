@@ -79,7 +79,7 @@ const LISTINGS = [
     featured: false,
     title: 'Нов тристаен апартамент',
     location: '📍 Асеновград',
-    img: 'https://github.com/gericodes/mywebsite/blob/main/5/1.jpg?raw=true',
+    img: 'https://imotstatic3.focus.bg/imot/photosimotbg/1/111//big1/1c178058017574111_YJ.jpg',
     feats: ['🛏 3 стаи', '📐 84 м²'],
     href: 'listing.html?id=5'
   },
