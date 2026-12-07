@@ -996,6 +996,25 @@ const LISTINGS = [
     img: 'https://github.com/gericodes/mywebsite/blob/main/56/01_Asenovgrad_Zapad_den.jpg?raw=true',
     feats: ['🛏 2 и 3 стаи', '📐 60–93 м²', '🏢 Етажи 2–5', '🏗 Ново строителство'],
     href: 'listing.html?id=56'
+  },
+  {
+    id: 57,
+    deal: 'rent',
+    city: 'asenovgrad',
+    cityLabel: 'Асеновград',
+    type: 'apartment',
+    typeLabel: '🏠 Едностайно',
+    price: '200',
+    priceUnit: '€ / месец',
+    priceRaw: 200,
+    size: 20,
+    isNew: true,
+    featured: false,
+    title: 'Под наем обзаведено едностайно жилище, Бачковски път, Асеновград',
+    location: '📍 Асеновград, Бачковски път',
+    img: '/57/1.jpg',
+    feats: ['🛏 1 стая', '📐 ~20 м²', '🏢 Партер', '🌳 Ползване на двор'],
+    href: 'listing.html?id=57'
   }
 ];
 
