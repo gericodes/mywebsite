@@ -464,6 +464,25 @@ const LISTINGS = [
     href: 'listing.html?id=25'
   },
   {
+    id: 26,
+    deal: 'sell',
+    city: 'asenovgrad',
+    cityLabel: 'Асеновград',
+    type: 'apartment',
+    typeLabel: '🏢 Апартамент',
+    price: '69 300',
+    priceUnit: '€',
+    priceRaw: 69300,
+    size: 70,
+    isNew: true,
+    featured: false,
+    title: 'Двустаен апартамент 70 м², кв. Запад, Асеновград – ново строителство',
+    location: '📍 кв. Запад, Асеновград',
+    img: 'https://cdn3.focus.bg/imot/photosimotbg/1/047//big1/1b178360269276047_BH.jpg',
+    feats: ['🛏 2 стаи', '📐 70 м²', '🏢 Етаж 5/7', '🏗 Ново строителство'],
+    href: 'listing.html?id=26'
+  },
+  {
     id: 27,
     deal: 'sell',
     city: 'drugi',
