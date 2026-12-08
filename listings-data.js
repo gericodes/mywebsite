@@ -464,25 +464,6 @@ const LISTINGS = [
     href: 'listing.html?id=25'
   },
   {
-    id: 26,
-    deal: 'sell',
-    city: 'asenovgrad',
-    cityLabel: 'Асеновград',
-    type: 'apartment',
-    typeLabel: '🏢 Апартамент',
-    price: '98 000',
-    priceUnit: '€',
-    priceRaw: 98000,
-    size: 98,
-    isNew: false,
-    featured: false,
-    title: 'Ново строителство двустаен апартамент с голяма тераса',
-    location: '📍 Асеновград',
-    img: 'https://github.com/gericodes/mywebsite/blob/main/26/1.jpg?raw=true',
-    feats: ['🛏 2 стаи', '📐 98 м²', '🌿 Голяма тераса'],
-    href: 'listing.html?id=26'
-  },
-  {
     id: 27,
     deal: 'sell',
     city: 'drugi',
