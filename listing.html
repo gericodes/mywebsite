@@ -3019,6 +3019,28 @@ const params = new URLSearchParams(window.location.search);
 const id = parseInt(params.get('id')) || 1;
 const listing = listings[id] || listings[1];
 
+// SEO: канонична връзка за всяка обява; несъществуваща обява не се индексира
+(function () {
+  var head = document.head;
+  if (listings[id] && String(id) === params.get('id')) {
+    var link = document.createElement('link');
+    link.rel = 'canonical';
+    link.href = 'https://imotnatochka.com/listing?id=' + id;
+    head.appendChild(link);
+    var tmp = document.createElement('div');
+    tmp.innerHTML = listing.description || '';
+    var text = (tmp.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 155);
+    var meta = document.querySelector('meta[name="description"]');
+    if (!meta) { meta = document.createElement('meta'); meta.name = 'description'; head.appendChild(meta); }
+    meta.content = text;
+  } else {
+    var robots = document.createElement('meta');
+    robots.name = 'robots';
+    robots.content = 'noindex';
+    head.appendChild(robots);
+  }
+})();
+
 document.title = listing.title + ' — Имотна точка';
 
 // Breadcrumb
