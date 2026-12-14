@@ -24,7 +24,7 @@ const LISTINGS = [
     location: '📍 стадиона, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/1/1.jpg?raw=true',
     feats: ['☕ 🥐 🍰 🧁 🍩 зала', '🚻 1 ', '📐 60 м²', '🔑 възможност за наемане'],
-    href: 'listing.html?id=1'
+    href: 'listing?id=1'
   },
   {
     id: 2,
@@ -43,7 +43,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/2/1.jpg?raw=true',
     feats: ['🛏 3 стаи', '📐 72 м²', '🏢 Етаж 1/3', '🧱 Стара тухла'],
-    href: 'listing.html?id=2'
+    href: 'listing?id=2'
   },
   {
     id: 3,
@@ -62,7 +62,7 @@ const LISTINGS = [
     location: '📍 с.Нови извор, Пловдив',
     img: 'https://github.com/gericodes/mywebsite/blob/main/3/1.jpg?raw=true',
     feats: ['🛏 3 стаи', '🚿 1 баня', '📐 190 м²', '🌳 Двор'],
-    href: 'listing.html?id=3'
+    href: 'listing?id=3'
   },
   {
     id: 5,
@@ -81,7 +81,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://imotstatic3.focus.bg/imot/photosimotbg/1/111//big1/1c178058017574111_YJ.jpg',
     feats: ['🛏 3 стаи', '📐 84 м²'],
-    href: 'listing.html?id=5'
+    href: 'listing?id=5'
   },
   {
     id: 6,
@@ -100,7 +100,7 @@ const LISTINGS = [
     location: '📍 с. Белащица, Родопи',
     img: 'https://github.com/gericodes/mywebsite/blob/main/6/1.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 68 м²'],
-    href: 'listing.html?id=6'
+    href: 'listing?id=6'
   },
   {
     id: 7,
@@ -119,7 +119,7 @@ const LISTINGS = [
     location: '📍 кв. Запад, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/7/1.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 70 м²', '🏗 В строеж'],
-    href: 'listing.html?id=7'
+    href: 'listing?id=7'
   },
   {
     id: 8,
@@ -138,7 +138,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/8/1.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 73 м²', '🏗 В строеж'],
-    href: 'listing.html?id=8'
+    href: 'listing?id=8'
   },
   {
     id: 9,
@@ -157,7 +157,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/9/1.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 91 м²', '🏗 В строеж'],
-    href: 'listing.html?id=9'
+    href: 'listing?id=9'
   },
   {
     id: 10,
@@ -176,7 +176,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/10/1.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 66 м²', '🏗 В строеж'],
-    href: 'listing.html?id=10'
+    href: 'listing?id=10'
   },
   {
     id: 11,
@@ -195,7 +195,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/11/1.jpg?raw=true',
     feats: ['🛏 3 стаи', '📐 93 м²'],
-    href: 'listing.html?id=11'
+    href: 'listing?id=11'
   },
   {
     id: 12,
@@ -214,7 +214,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/12/1.jpg?raw=true',
     feats: ['🛏 3 стаи', '📐 100 м²'],
-    href: 'listing.html?id=12'
+    href: 'listing?id=12'
   },
   {
     id: 13,
@@ -233,7 +233,7 @@ const LISTINGS = [
     location: '📍 с. Катуница, Садово',
     img: 'https://github.com/gericodes/mywebsite/blob/main/13/1.jpg?raw=true',
     feats: ['🌍 Земя за инвестиция', '📐 4219 м²'],
-    href: 'listing.html?id=13'
+    href: 'listing?id=13'
   },
   {
     id: 14,
@@ -252,7 +252,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/14/1.jpg?raw=true',
     feats: ['🛏 3 стаи', '📐 80 м²'],
-    href: 'listing.html?id=14'
+    href: 'listing?id=14'
   },
   {
     id: 15,
@@ -271,7 +271,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/15/1.jpg?raw=true',
     feats: ['🛏 3 стаи', '📐 90 м²'],
-    href: 'listing.html?id=15'
+    href: 'listing?id=15'
   },
   {
     id: 16,
@@ -290,7 +290,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/16/1.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 71 м²', '🌳 Двор'],
-    href: 'listing.html?id=16'
+    href: 'listing?id=16'
   },
   {
     id: 17,
@@ -309,7 +309,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/17/1.jpg?raw=true',
     feats: ['🌍 Парцел', '📐 1440 м²'],
-    href: 'listing.html?id=17'
+    href: 'listing?id=17'
   },
   {
     id: 18,
@@ -328,7 +328,7 @@ const LISTINGS = [
     location: '📍 с. Крушово, гр. Лъки',
     img: 'https://github.com/gericodes/mywebsite/blob/main/18/1.jpg?raw=true',
     feats: ['🏡 Къща', '📐 189 м²'],
-    href: 'listing.html?id=18'
+    href: 'listing?id=18'
   },
   {
     id: 19,
@@ -347,7 +347,7 @@ const LISTINGS = [
     location: '📍 с. Павелско, Чепеларе',
     img: 'https://github.com/gericodes/mywebsite/blob/main/19/1.jpg?raw=true',
     feats: ['🛏 8 стаи', '📐 460 м²'],
-    href: 'listing.html?id=19'
+    href: 'listing?id=19'
   },
   {
     id: 20,
@@ -366,7 +366,7 @@ const LISTINGS = [
     location: '📍 гр. Куклен, Пловдив',
     img: 'https://github.com/gericodes/mywebsite/blob/main/20/1.jpg?raw=true',
     feats: ['🌍 Земя за производство', '📐 3998 м²'],
-    href: 'listing.html?id=20'
+    href: 'listing?id=20'
   },
   {
     id: 21,
@@ -385,7 +385,7 @@ const LISTINGS = [
     location: '📍 кв. Долни Воден, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/21/1.jpg?raw=true',
     feats: ['🌍 Земя за промяна на статут', '📐 6301 м²'],
-    href: 'listing.html?id=21'
+    href: 'listing?id=21'
   },
   {
     id: 22,
@@ -404,7 +404,7 @@ const LISTINGS = [
     location: '📍 с. Патриарх Евтимово, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/22/1.jpg?raw=true',
     feats: ['🛏 5 стаи', '🏡 Къща', '🌳 Двор', '📐 1092 м²'],
-    href: 'listing.html?id=22'
+    href: 'listing?id=22'
   },
   {
     id: 23,
@@ -423,7 +423,7 @@ const LISTINGS = [
     location: '📍 с. Милево, Садово',
     img: 'https://github.com/gericodes/mywebsite/blob/main/23/1.jpg?raw=true',
     feats: ['🌍 Земя за инвестиция', '💧 Бряг на Марица', '📐 10746 м²'],
-    href: 'listing.html?id=23'
+    href: 'listing?id=23'
   },
   {
     id: 24,
@@ -442,7 +442,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/24/1.jpg?raw=true',
     feats: ['🏪 Магазин / Склад', '📐 300 м²'],
-    href: 'listing.html?id=24'
+    href: 'listing?id=24'
   },
   {
     id: 25,
@@ -461,7 +461,7 @@ const LISTINGS = [
     location: '📍 Коматево, Пловдив',
     img: 'https://github.com/gericodes/mywebsite/blob/main/25/1.jpg?raw=true',
     feats: ['🛏 4 стаи', '📐 500 м²'],
-    href: 'listing.html?id=25'
+    href: 'listing?id=25'
   },
   {
     id: 26,
@@ -480,7 +480,7 @@ const LISTINGS = [
     location: '📍 кв. Запад, Асеновград',
     img: 'https://cdn3.focus.bg/imot/photosimotbg/1/047//big1/1b178360269276047_BH.jpg',
     feats: ['🛏 2 стаи', '📐 70 м²', '🏢 Етаж 5/7', '🏗 Ново строителство'],
-    href: 'listing.html?id=26'
+    href: 'listing?id=26'
   },
   {
     id: 27,
@@ -499,7 +499,7 @@ const LISTINGS = [
     location: '📍 с. Белащица, Родопи',
     img: 'https://github.com/gericodes/mywebsite/blob/main/27/1.jpg?raw=true',
     feats: ['🛏 3 стаи', '📐 117.67 м²'],
-    href: 'listing.html?id=27'
+    href: 'listing?id=27'
   },
   {
     id: 28,
@@ -518,7 +518,7 @@ const LISTINGS = [
     location: '📍 Пловдив',
     img: 'https://github.com/gericodes/mywebsite/blob/main/28/1.jpg?raw=true',
     feats: ['🅿️ Гараж / Паркомясто', '📐 20 м²'],
-    href: 'listing.html?id=28'
+    href: 'listing?id=28'
   },
   {
     id: 29,
@@ -537,7 +537,7 @@ const LISTINGS = [
     location: '📍 Пловдив',
     img: 'https://github.com/gericodes/mywebsite/blob/main/29/1.jpg?raw=true',
     feats: ['🅿️ Гараж / Паркомясто', '📐 20 м²'],
-    href: 'listing.html?id=29'
+    href: 'listing?id=29'
   },
   {
     id: 30,
@@ -556,7 +556,7 @@ const LISTINGS = [
     location: '📍 с. Горнослав, Асеновград',
     img: 'https://static.realistimo.com/images/ce8eaec23275db7807e52b5fb03feadc86d51f5f.jpg',
     feats: ['🏡 2 етажа', '📐 75 м²', '🌳 Двор 556 м²', '🌄 Панорамна гледка'],
-    href: 'listing.html?id=30'
+    href: 'listing?id=30'
   },
   {
     id: 31,
@@ -575,7 +575,7 @@ const LISTINGS = [
     location: '📍 с. Белащица, Родопи',
     img: 'https://github.com/gericodes/mywebsite/blob/main/31/1.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 74 м²'],
-    href: 'listing.html?id=31'
+    href: 'listing?id=31'
   },
   {
     id: 32,
@@ -594,7 +594,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/32/1.jpg?raw=true',
     feats: ['🏡 Етаж от къща','🛏 3 стаи',  '📐 162 м²'],
-    href: 'listing.html?id=32'
+    href: 'listing?id=32'
   },
   {
     id: 33,
@@ -613,7 +613,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/33/1.jpg?raw=true',
     feats: ['🌍 Парцел', '📐 1560 м²'],
-    href: 'listing.html?id=33'
+    href: 'listing?id=33'
   },
   {
     id: 35,
@@ -632,7 +632,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/35/1.jpg?raw=true',
     feats: ['🌍 Земеделска земя', '📐 1152 м²'],
-    href: 'listing.html?id=35'
+    href: 'listing?id=35'
   },
   {
     id: 36,
@@ -651,7 +651,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/36/1.jpg?raw=true',
     feats: ['🌍 Парцел', '📐 992 м²'],
-    href: 'listing.html?id=36'
+    href: 'listing?id=36'
   },
   {
     id: 37,
@@ -670,7 +670,7 @@ const LISTINGS = [
     location: '📍 кв. Изток, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/37/1.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 56 м²', '🏢 Етаж 6/6', '🧱 Монолит', '🏠 Таван и изба'],
-    href: 'listing.html?id=37'
+    href: 'listing?id=37'
   },
   {
     id: 38,
@@ -689,7 +689,7 @@ const LISTINGS = [
     location: '📍 с. Нареченски бани, Родопи',
     img: 'https://github.com/gericodes/mywebsite/blob/main/38/1.jpg?raw=true',
     feats: ['🌍 Парцел', '📐 327 м²'],
-    href: 'listing.html?id=38'
+    href: 'listing?id=38'
   },
   {
     id: 39,
@@ -708,7 +708,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/39/1.jpg?raw=true',
     feats: ['🌍 Парцел', '📐 1319 м²'],
-    href: 'listing.html?id=39'
+    href: 'listing?id=39'
   },
   {
     id: 40,
@@ -727,7 +727,7 @@ const LISTINGS = [
     location: '📍 с. Милево, Родопи',
     img: 'https://github.com/gericodes/mywebsite/blob/main/40/1.jpg?raw=true',
     feats: ['🌍 Парцел', '📐 4071 м²'],
-    href: 'listing.html?id=40'
+    href: 'listing?id=40'
   },
   {
     id: 41,
@@ -746,7 +746,7 @@ const LISTINGS = [
     location: '📍 с. Поройна, Родопи',
     img: 'https://github.com/gericodes/mywebsite/blob/main/41/1.jpg?raw=true',
     feats: ['🏡 Къща', '📐 130 м²'],
-    href: 'listing.html?id=41'
+    href: 'listing?id=41'
   },
   {
     id: 42,
@@ -765,7 +765,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/42/1.jpg?raw=true',
     feats: ['🏡 Къща', '📐 64 м²', '🌳 Двор'],
-    href: 'listing.html?id=42'
+    href: 'listing?id=42'
   },
   {
     id: 43,
@@ -784,7 +784,7 @@ const LISTINGS = [
     location: '📍 с. Руен, Родопи',
     img: 'https://github.com/gericodes/mywebsite/blob/main/43/1.jpg?raw=true',
     feats: ['🌍 Парцел', '📐 760 м²', '🌳 Двор'],
-    href: 'listing.html?id=43'
+    href: 'listing?id=43'
   },
   {
     id: 44,
@@ -803,7 +803,7 @@ const LISTINGS = [
     location: '📍 с. Конуш, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/44/1.jpg?raw=true',
     feats: ['🌍 Парцел', '📐 980 м²'],
-    href: 'listing.html?id=44'
+    href: 'listing?id=44'
   },
   {
     id: 45,
@@ -822,7 +822,7 @@ const LISTINGS = [
     location: '📍 с. Сини връх, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/45/1.jpg?raw=true',
     feats: ['🌍 Парцел', '📐 887 м²'],
-    href: 'listing.html?id=45'
+    href: 'listing?id=45'
   },
   {
     id: 46,
@@ -841,7 +841,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/46/1.jpg?raw=true',
     feats: ['🌍 Парцел', '📐 1800 м²'],
-    href: 'listing.html?id=46'
+    href: 'listing?id=46'
   },
   {
     id: 48,
@@ -860,7 +860,7 @@ const LISTINGS = [
     location: '📍 с. Мулдава, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/48/1.jpg?raw=true',
     feats: ['🌍 Парцел', '📐 9000 м²'],
-    href: 'listing.html?id=48'
+    href: 'listing?id=48'
   },
   {
     id: 49,
@@ -879,7 +879,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/49/1.jpg?raw=true',
     feats: ['🏭 Производствен цех','📐 927 м²'],
-    href: 'listing.html?id=49'
+    href: 'listing?id=49'
   },  
   {
     id: 51,
@@ -898,7 +898,7 @@ const LISTINGS = [
     location: '📍 с. Белащица',
     img: 'https://github.com/gericodes/mywebsite/blob/main/51/1.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 73,90 м²', '🏢 Етаж 2/3', '🏗 Акт 14'],
-    href: 'listing.html?id=51'
+    href: 'listing?id=51'
   },
   {
     id: 52,
@@ -917,7 +917,7 @@ const LISTINGS = [
     location: '📍 с. Борово, Асеновград',
     img: 'https://imotstatic4.focus.bg/imot/photosimotbg/1/247//big1/1j179544668354247_Ii.jpg',
     feats: ['🏡 Къща', '📐 130 м²', '🌳 Двор 200 м²', '🌲 До Кръстова гора'],
-    href: 'listing.html?id=52'                                           
+    href: 'listing?id=52'                                           
   },
   {
     id: 53,
@@ -936,7 +936,7 @@ const LISTINGS = [
     location: '📍 гр. Лъки',
     img: 'https://github.com/gericodes/mywebsite/blob/main/53/1.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 52 м²', '🏢 Етаж 5/5', '☀️ Южно изложение'],
-    href: 'listing.html?id=53'
+    href: 'listing?id=53'
   },
   {
     id: 54,
@@ -955,7 +955,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://imotstatic4.focus.bg/imot/photosimotbg/2/222//big/2e178108157773222_t7.jpg',
     feats: ['🛏 4 стаи', '📐 120 м²', '🏢 Етаж 1/3', '🔑 Дългосрочен наем'],
-    href: 'listing.html?id=54'
+    href: 'listing?id=54'
   },
   {
     id: 55,
@@ -974,7 +974,7 @@ const LISTINGS = [
     location: '📍 Асеновград',
     img: 'https://imotstatic2.focus.bg/imot/photosimotbg/2/418//big1/2c177928415423418_M.jpg',
     feats: ['🛏 2 стаи', '📐 60 м²', '🏢 Етаж 4/5', '🛋 Частично обзаведен'],
-    href: 'listing.html?id=55'
+    href: 'listing?id=55'
   },                          
   
 
@@ -995,7 +995,7 @@ const LISTINGS = [
     location: '📍 кв. Запад, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/56/01_Asenovgrad_Zapad_den.jpg?raw=true',
     feats: ['🛏 2 и 3 стаи', '📐 60–93 м²', '🏢 Етажи 2–5', '🏗 Ново строителство'],
-    href: 'listing.html?id=56'
+    href: 'listing?id=56'
   },
   {
     id: 57,
@@ -1014,7 +1014,7 @@ const LISTINGS = [
     location: '📍 Асеновград, Бачковски път',
     img: '/57/1.jpg',
     feats: ['🛏 1 стая', '📐 ~20 м²', '🏢 Партер', '🌳 Ползване на двор'],
-    href: 'listing.html?id=57'
+    href: 'listing?id=57'
   },
   {
     id: 58,
@@ -1033,7 +1033,7 @@ const LISTINGS = [
     location: '📍 кв. Запад, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/56/08_razpredelenie_60-86kvm.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 60,86 м²', '🏢 Етажи 1, 2, 3, 4, 5', '🌿 Лоджия'],
-    href: 'listing.html?id=58'
+    href: 'listing?id=58'
   },
   {
     id: 59,
@@ -1052,7 +1052,7 @@ const LISTINGS = [
     location: '📍 кв. Запад, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/56/07_razpredelenie_62-04kvm.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 62,04 м²', '🏢 Етажи 4, 5', '🌿 Балкон'],
-    href: 'listing.html?id=59'
+    href: 'listing?id=59'
   },
   {
     id: 60,
@@ -1071,7 +1071,7 @@ const LISTINGS = [
     location: '📍 кв. Запад, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/56/06_razpredelenie_63-55kvm.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 63,55 м²', '🏢 Етажи 2, 5', '🌿 Балкон'],
-    href: 'listing.html?id=60'
+    href: 'listing?id=60'
   },
   {
     id: 61,
@@ -1090,7 +1090,7 @@ const LISTINGS = [
     location: '📍 кв. Запад, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/56/05_razpredelenie_66-83kvm.jpg?raw=true',
     feats: ['🛏 2 стаи', '📐 66,83 м²', '🏢 Етажи 2, 3, 5', '🌿 Лоджия'],
-    href: 'listing.html?id=61'
+    href: 'listing?id=61'
   },
   {
     id: 62,
@@ -1109,7 +1109,7 @@ const LISTINGS = [
     location: '📍 кв. Запад, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/56/04_razpredelenie_73-75kvm.jpg?raw=true',
     feats: ['🛏 3 стаи', '📐 73,75 м²', '🏢 Етаж 2', '🌿 Лоджия'],
-    href: 'listing.html?id=62'
+    href: 'listing?id=62'
   },
   {
     id: 63,
@@ -1128,7 +1128,7 @@ const LISTINGS = [
     location: '📍 кв. Запад, Асеновград',
     img: 'https://github.com/gericodes/mywebsite/blob/main/56/03_razpredelenie_92-56kvm.jpg?raw=true',
     feats: ['🛏 3 стаи', '📐 92,56 м²', '🏢 Етажи 2, 3, 5', '🌿 Лоджия'],
-    href: 'listing.html?id=63'
+    href: 'listing?id=63'
   },
   {
     id: 64,
@@ -1147,7 +1147,7 @@ const LISTINGS = [
     location: '📍 ж.к. Запад, Асеновград',
     img: '/64/1.png',
     feats: ['🛏 2 стаи', '📐 74,80 м²', '🏢 Етаж 4/6', '🏗 Ново строителство'],
-    href: 'listing.html?id=64'
+    href: 'listing?id=64'
   },
   {
     id: 65,
@@ -1166,7 +1166,7 @@ const LISTINGS = [
     location: '📍 ж.к. Запад, Асеновград',
     img: '/65/1.png',
     feats: ['🛏 3 стаи', '🚿 2 бани', '📐 108,62 м²', '🏢 Етаж 3/6'],
-    href: 'listing.html?id=65'
+    href: 'listing?id=65'
   },
   {
     id: 66,
@@ -1185,7 +1185,7 @@ const LISTINGS = [
     location: '📍 ж.к. Запад, Асеновград',
     img: '/66/1.jpg',
     feats: ['🛏 3 стаи', '🚿 2 бани', '📐 132,49 м²', '🏢 Етаж 2/6'],
-    href: 'listing.html?id=66'
+    href: 'listing?id=66'
   },
   {
     id: 67,
@@ -1204,7 +1204,7 @@ const LISTINGS = [
     location: '📍 ж.к. Запад, Асеновград',
     img: '/67/1.jpg',
     feats: ['🛏 3 стаи', '🚿 2 бани', '📐 143,42 м²', '🏢 Етаж 6/6 (мансарда)'],
-    href: 'listing.html?id=67'
+    href: 'listing?id=67'
   }
 ];
 
