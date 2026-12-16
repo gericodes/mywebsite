@@ -1262,6 +1262,25 @@ const LISTINGS = [
     img: '/70/1.jpg',
     feats: ['🍇 Лозе, III кат.', '📐 3 070 м²', '🛣 Излиза на две улици'],
     href: 'listing?id=70'
+  },
+  {
+    id: 71,
+    deal: 'sell',
+    city: 'asenovgrad',
+    cityLabel: 'Асеновград',
+    type: 'apartment',
+    typeLabel: '🏢 Тристаен',
+    price: '180 000',
+    priceUnit: '€',
+    priceRaw: 180000,
+    size: 96,
+    isNew: true,
+    featured: false,
+    title: 'Тристаен апартамент 96,11 м² + гараж, преустроен в жилище, Асеновград',
+    location: '📍 Асеновград',
+    img: '/71/07.jpg',
+    feats: ['🛏 2 спални', '📐 96,11 м²', '🏢 Етаж 2', '🔨 За ремонт'],
+    href: 'listing?id=71'
   }
 ];
 
