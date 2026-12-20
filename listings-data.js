@@ -331,25 +331,6 @@ const LISTINGS = [
     href: 'listing?id=18'
   },
   {
-    id: 19,
-    deal: 'sell',
-    city: 'drugi',
-    cityLabel: 'с. Павелско',
-    type: 'house',
-    typeLabel: '🏡 Къща',
-    price: '409 000',
-    priceUnit: '€',
-    priceRaw: 409000,
-    size: 460,
-    isNew: false,
-    featured: false,
-    title: 'Продажба Къща гр. Чепеларе - с. Павелско 460m²',
-    location: '📍 с. Павелско, Чепеларе',
-    img: 'https://github.com/gericodes/mywebsite/blob/main/19/1.jpg?raw=true',
-    feats: ['🛏 8 стаи', '📐 460 м²'],
-    href: 'listing?id=19'
-  },
-  {
     id: 20,
     deal: 'sell',
     city: 'drugi',
